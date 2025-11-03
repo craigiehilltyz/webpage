@@ -1,0 +1,241 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type":"Feature",
+      "geometry": {"type":"Point","coordinates":[16.39428,48.203452]},
+      "properties":{
+        "name":"维也纳 — 出生地与童年居所（Neuwaldeggstraße 38）",
+        "address":"Neuwaldeggstraße 38, 1190 Wien",
+        "time_start":1889,
+        "time_end":1913,
+        "time_label":"1889-1913",
+        "type":"birth",
+        "description":"1889年4月26日，维特根斯坦出生于此。这座维特根斯坦家族的大理石宅邸，家境优渥且艺术氛围浓厚，母亲莱奥波迪内主持的音乐沙龙，深深影响了他早年的艺术感知。",
+        "highlight": true,
+        "image":"",
+        "note":"坐标为给定的精确坐标。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[14.28583,48.30694]},
+      "properties":{
+        "name":"林茨 — 中学（Realschule Linz）",
+        "address":"Linz, Oberösterreich (Realschule)",
+        "time_start":1903,
+        "time_end":1906,
+        "time_label":"1903-1906",
+        "type":"study",
+        "description":"1903至1906年就读于林茨实科中学，与阿道夫·希特勒为同期校友，但并无史料记载两人有交集。维特根斯坦难以适应传统校园环境，学业成绩处于中等偏下。",
+        "note":"坐标为林茨市近似值（原文未提供精确地址）。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[0.1218,52.2053]},
+      "properties":{
+        "name":"剑桥 — 三一学院（Trinity College）",
+        "address":"Trinity College, Cambridge CB2 1TQ",
+        "time_start":1911,
+        "time_end":1947,
+        "time_label":"1911-1913; 1929-1947",
+        "type":"study",
+        "description":"经弗雷格引荐，维特根斯坦师从罗素，逐步形成早期哲学思想。1929年，他以《逻辑哲学论》获博士学位，1939年出任哲学教授，曾多次在此居住与任教。",
+        "highlight": true,
+        "image":"",
+        "note":"地点定位为剑桥三一学院。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[0.1140,52.2058]},
+      "properties":{
+        "name":"剑桥 — Whewell's Court / Sidney Street / Storey's Way 等住所",
+        "address":"Whewell's Court; Sidney Street 35; Storey's Way 76 (逝世地)",
+        "time_start":1912,
+        "time_end":1951,
+        "time_label":"1912 起；1951 逝世",
+        "type":"residence",
+        "description":"1912年起，维特根斯坦先居住于Whewell's Courts塔楼顶端，后迁至Sidney Street 35号。1951年4月29日，他在Storey's Way 76号（医生家中）与世长辞。",
+        "highlight": true,
+        "image":"",
+        "note":"Storey's Way 76号的逝世坐标，在下一条目中以更精确坐标标注。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[0.1282,52.2040]},
+      "properties":{
+        "name":"剑桥 — 逝世地（Storey's Way 76）",
+        "address":"Storey's Way 76, Cambridge",
+        "time_start":1951,
+        "time_end":1951,
+        "time_label":"1951-04-29（逝世）",
+        "type":"death",
+        "description":"维特根斯坦在爱德华·贝文医生家中病逝，临终遗言为“告诉他们，我度过了美好的一生”。",
+        "highlight": true,
+        "image":"",
+        "note":"坐标为给定精确坐标。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[-0.089,51.504]},
+      "properties":{
+        "name":"伦敦 — Guy's Hospital（战时短期工作）",
+        "address":"Guy's Hospital, London",
+        "time_start":1941,
+        "time_end":1944,
+        "time_label":"1941-1944",
+        "type":"work",
+        "description":"二战期间，维特根斯坦匿名在医院担任实验室助手与看门人，主动拒绝了公开的教授职位。",
+        "note":"坐标为Guy's Hospital近似值。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[-1.617,54.971]},
+      "properties":{
+        "name":"纽卡斯尔 — Royal Victoria Infirmary（战时工作）",
+        "address":"Royal Victoria Infirmary, Newcastle upon Tyne",
+        "time_start":1941,
+        "time_end":1944,
+        "time_label":"1941-1944",
+        "type":"work",
+        "description":"期间曾短期调任至泰恩河畔纽卡斯尔的医院，继续以匿名身份担任实验室助手等岗位。",
+        "note":"坐标为纽卡斯尔RVI医院近似值。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[7.60056,61.49028]},
+      "properties":{
+        "name":"挪威 — Skjolden（木屋 Østerrike）",
+        "address":"Skjolden, Sognefjord, Norway",
+        "time_start":1913,
+        "time_end":1922,
+        "time_label":"1913-1914; 1921-1922",
+        "type":"residence",
+        "description":"维特根斯坦在Skjolden自建了名为“Østerrike”的木屋，《逻辑学笔记》的核心内容便是在此完成。这座木屋于1958年被拆除，2019年按原貌重建。",
+        "highlight": true,
+        "image":"",
+        "note":"坐标为给定精确坐标。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[19.9450,50.0647]},
+      "properties":{
+        "name":"克拉科夫（东线战场活动）",
+        "address":"Kraków (Eastern front activities)",
+        "time_start":1914,
+        "time_end":1918,
+        "time_label":"1914-1918",
+        "type":"wartime",
+        "description":"一战期间，维特根斯坦志愿加入奥匈帝国军队，担任炮兵军官，在战壕中坚持记录哲学思考。他曾被调往罗马尼亚边境服役，并因表现获颁勋章。",
+        "note":"坐标为克拉科夫市中心近似值。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[22.0000,49.0000]},
+      "properties":{
+        "name":"喀尔巴阡山脉（东线战场）",
+        "address":"Carpathian Mountains (Eastern Front)",
+        "time_start":1914,
+        "time_end":1918,
+        "time_label":"1914-1918",
+        "type":"wartime",
+        "description":"服役期间，维特根斯坦曾驻守喀尔巴阡山脉区域，在极端恶劣的战场环境中，始终未中断写作与思考。",
+        "note":"坐标为该区域中心近似值（原文未给出精确地点）。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[13.819,41.489]},
+      "properties":{
+        "name":"意大利 — 卡西诺（战俘营）",
+        "address":"Cassino, Italy (POW camp)",
+        "time_start":1918,
+        "time_end":1919,
+        "time_label":"1918-11 - 1919-01",
+        "type":"wartime",
+        "description":"奥匈帝国战败后，维特根斯坦在卡西诺被俘。关押期间，他通过凯恩斯与罗素取得联系，最终促成了《逻辑哲学论》的出版。",
+        "note":"坐标为卡西诺市近似值。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[15.6678,47.6561]},
+      "properties":{
+        "name":"奥地利 — 特拉滕巴赫（Trattenbach）教师生涯",
+        "address":"Trattenbach, Lower Austria",
+        "time_start":1920,
+        "time_end":1924,
+        "time_label":"1920-1924",
+        "type":"work",
+        "description":"放弃家族遗产后，维特根斯坦前往当地担任小学教师。因教学作风严苛，与村民产生冲突，期间他编写了《民校学生词典》。",
+        "note":"坐标为特拉滕巴赫镇近似值（原文未给出具体经纬度）。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[16.3722,48.2123]},
+      "properties":{
+        "name":"维也纳 — Kundmanngasse 19（维特根斯坦住宅，设计建造）",
+        "address":"Kundmanngasse 19, Vienna",
+        "time_start":1926,
+        "time_end":1928,
+        "time_label":"1926-1928（设计建造）",
+        "type":"other",
+        "description":"这是维特根斯坦为姐姐玛格丽特设计的现代主义住宅，集中体现了他对逻辑与美学的融合理念，如今这座建筑是保加利亚驻维也纳使馆。",
+        "highlight": true,
+        "image":"",
+        "note":"坐标为给定精确坐标。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[-9.683,53.537]},
+      "properties":{
+        "name":"爱尔兰 — 基拉里半岛 / 戈尔韦郡（隐居）",
+        "address":"Killary Peninsula, County Galway, Ireland",
+        "time_start":1947,
+        "time_end":1949,
+        "time_label":"1947-1949",
+        "type":"residence",
+        "description":"晚年的维特根斯坦隐居于基拉里半岛，在此完成了《哲学研究》的修订工作，他曾称此地“远离一切文明喧嚣”。",
+        "note":"坐标为基拉里半岛近似值（原文未给出确切地址）。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[-6.2603,53.3498]},
+      "properties":{
+        "name":"都柏林 — Ross Hotel（短期居住）",
+        "address":"Ross Hotel, Dublin (短期)",
+        "time_start":1949,
+        "time_end":1949,
+        "time_label":"1949",
+        "type":"residence",
+        "description":"因健康状况恶化，维特根斯坦临时迁居都柏林，期间居住于Ross Hotel。这段时间他曾外出旅行，并被确诊为前列腺癌。",
+        "note":"坐标为都柏林市中心近似值（Ross Hotel精确位置待补充）。"
+      }
+    },
+    {
+      "type":"Feature",
+      "geometry":{"type":"Point","coordinates":[11.0,47.8]},
+      "properties":{
+        "name":"奥地利 — Untertölz（教师 / 修道院园艺）",
+        "address":"Untertölz area, Lower Austria (approx.)",
+        "time_start":1924,
+        "time_end":1926,
+        "time_label":"1924-1926",
+        "type":"work",
+        "description":"因体罚事件辞职后，维特根斯坦前往修道院从事园艺工作，期间他曾认真考虑过成为一名修士。",
+        "note":"坐标为近似值，原文地名为'Untertölz'（确切地理位置需进一步确认）。"
+      }
+    }
+  ]
+}

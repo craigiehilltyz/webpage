@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>维特根斯坦的生平轨迹</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.css" rel="stylesheet">
+</head>
+<body>
+  <div id="map"></div>
+
+  <div id="title-box">
+    <h1>维特根斯坦的生平轨迹</h1>
+    <p>Wittgenstein’s Life Journey</p>
+  </div>
+
+  <div id="time-label">加载中...</div>
+
+  <div id="controls">
+    <button id="play">▶ 播放</button>
+    <button id="pause">⏸ 暂停</button>
+  </div>
+
+  <!-- 侧边栏信息面板 -->
+  <div id="sidebar">
+    <div id="info-content"></div>
+    <div id="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+  </div>
+
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
